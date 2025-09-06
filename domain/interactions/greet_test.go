@@ -1,15 +1,15 @@
-package go_specs_greet_test
+package interactions_test
 
 import (
 	"testing"
 
-	go_specs_greet "github.com/Youssifahmed12/go-specs-greet"
+	"github.com/Youssifahmed12/go-specs-greet/domain/interactions"
 	specifications "github.com/Youssifahmed12/go-specs-greet/specification"
 )
 
 func TestGreet(t *testing.T) {
 	specifications.GreetSpecification(
 		t,
-		specifications.GreetAdapter(go_specs_greet.Greet),
+		specifications.GreetAdapter(interactions.Greet),
 	)
 }
