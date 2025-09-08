@@ -28,5 +28,5 @@ func (d Driver) greetService(name, path string) (string, error) {
 	if err != nil {
 		return "", err
 	}
-	return string(greeting) + name, nil
+	return string(greeting), nil
 }
