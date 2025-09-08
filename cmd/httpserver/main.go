@@ -7,6 +7,6 @@ import (
 )
 
 func main() {
-	handler := http.HandlerFunc(httpserver.Handler)
-	http.ListenAndServe(":8080", handler)
+
+	http.ListenAndServe(":8080", httpserver.NewHandler())
 }
