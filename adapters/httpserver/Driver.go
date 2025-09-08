@@ -11,7 +11,15 @@ type Driver struct {
 }
 
 func (d Driver) Greet(name string) (string, error) {
-	res, err := d.Client.Get(d.BaseURL + "/greet?name=" + name)
+	return d.greetService(name, "greet")
+}
+
+func (d Driver) Curse(name string) (string, error) {
+	return d.greetService(name, "curse")
+}
+
+func (d Driver) greetService(name, path string) (string, error) {
+	res, err := d.Client.Get(d.BaseURL + "/" + path + "?name=" + name)
 	if err != nil {
 		return "", err
 	}
